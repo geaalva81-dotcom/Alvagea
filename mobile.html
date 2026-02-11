@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Legend</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Custom -->
+    <style>
+        body {
+            background-color: #0b1023;
+            color: #ffffff;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: linear-gradient(90deg, #0d6efd, #6f42c1);
+        }
+
+        .navbar-brand, .nav-link {
+            color: #ffd966 !important;
+            font-weight: bold;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+            url('https://images.alphacoders.com/129/1299484.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 20px;
+            text-align: center;
+            animation: fadeDown 2s;
+        }
+
+        @keyframes fadeDown {
+            from { opacity: 0; transform: translateY(-40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        header h1 {
+            color: #ffd966;
+            font-size: 3rem;
+        }
+
+        /* Teks berjalan */
+        marquee {
+            background-color: #1a1f3c;
+            color: #ffd966;
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        /* Section */
+        section {
+            padding: 60px 20px;
+        }
+
+        /* Card */
+        .card {
+            background-color: #1a1f3c;
+            color: white;
+            border: none;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0d6efd;
+            color: #ffd966;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand" href="#">Mobile Legend</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">about</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mobile.html">mobile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#badminton.html">badminton</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Teks Berjalan -->
+    <marquee>🔥 Selamat Datang di Website Mobile Legend – Bang Bang 🔥</marquee>
+
+    <!-- Header -->
+    <header id="home">
+        <h1 class="fw-bold">MOBILE LEGEND</h1>
+        <p class="lead">Game MOBA Terpopuler di Dunia</p>
+        <button class="btn btn-warning mt-3">Main Sekarang</button>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="container text-center">
+        <h2 class="text-warning mb-4">Tentang Mobile Legend</h2>
+        <p>
+            Mobile Legend adalah game MOBA 5 vs 5 yang dimainkan secara online.
+            Game ini menuntut kerja sama tim, strategi, dan kecepatan tangan
+            untuk menghancurkan base musuh dan meraih kemenangan.
+        </p>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="container">
+        <div class="row text-center">
+            <div class="col-md-4 mb-4">
+                <div class="card p-3">
+                    <img src="mobile1.jpg" class="card-img-top" alt="Hero ML">
+                    <div class="card-body">
+                        <h5 class="card-title text-warning">Hero Kuat</h5>
+                        <p class="card-text">Beragam hero dengan role unik.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card p-3">
+                    <img src="mobile2.jpg" class="card-img-top" alt="Rank ML">
+                    <div class="card-body">
+                        <h5 class="card-title text-warning">Rank Kompetitif</h5>
+                        <p class="card-text">Naik rank dari Warrior sampai Mythic.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card p-3">
+                    <img src="mobile3.jpg" class="card-img-top" alt="Skin ML">
+                    <div class="card-body">
+                        <h5 class="card-title text-warning">Skin Keren</h5>
+                        <p class="card-text">Skin epic, legend, dan collector.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container text-center">
+        <h2 class="text-warning mb-4">Contact</h2>
+        <p>Email : support@mobilelegend.com</p>
+        <p>Instagram : @mobilelegendsgame</p>
+        <p>YouTube : Mobile Legends Official</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Mobile Legend Fan Website</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

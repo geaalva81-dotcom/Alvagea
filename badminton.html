@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badminton</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Custom -->
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4fff6;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: linear-gradient(90deg, #2f9e44, #74b816);
+        }
+
+        .navbar-brand, .nav-link {
+            color: #ffffff !important;
+            font-weight: bold;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+            url('https://images.unsplash.com/photo-1602511211692-88c36b2e1b6f');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 20px;
+            text-align: center;
+            color: white;
+            animation: fadeIn 2s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        header h1 {
+            color: #ffe066;
+            font-size: 3rem;
+        }
+
+        /* Teks Berjalan */
+        marquee {
+            background-color: #d3f9d8;
+            color: #2b8a3e;
+            font-weight: bold;
+            padding: 10px;
+        }
+
+        /* Section */
+        section {
+            padding: 60px 20px;
+        }
+
+        /* Card */
+        .card {
+            border: none;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2f9e44;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand" href="#">Badminton</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">about</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mobile.html">mobile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="badminton.html">badminton</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Teks Berjalan -->
+    <marquee>🏸 Selamat Datang di Website Olahraga Badminton 🏸</marquee>
+
+    <!-- Header -->
+    <header id="home">
+        <h1 class="fw-bold">BADMINTON</h1>
+        <p class="lead">Olahraga Cepat, Sehat, dan Penuh Strategi</p>
+        <button class="btn btn-warning mt-3">Mulai Bermain</button>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="container text-center">
+        <h2 class="text-success mb-4">Tentang Badminton</h2>
+        <p>
+            Badminton adalah olahraga raket yang dimainkan secara tunggal atau ganda.
+            Olahraga ini melatih kecepatan, kelincahan, konsentrasi, dan daya tahan tubuh.
+            Badminton sangat populer di Indonesia dan dunia.
+        </p>
+    </section>
+
+    <!-- Galeri -->
+    <section class="container">
+        <div class="row text-center">
+            <div class="col-md-4 mb-4">
+                <div class="card shadow">
+                    <img src="badminton1.jpg" class="card-img-top" alt="Badminton 1">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Latihan</h5>
+                        <p class="card-text">Melatih teknik dan stamina.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card shadow">
+                    <img src="badminton2.jpg" class="card-img-top" alt="Badminton 2">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Pertandingan</h5>
+                        <p class="card-text">Persaingan yang sportif.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card shadow">
+                    <img src="badminton3.jpg" class="card-img-top" alt="Badminton 3">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Prestasi</h5>
+                        <p class="card-text">Mencapai kemenangan dan medali.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container text-center">
+        <h2 class="text-success mb-4">Contact</h2>
+        <p>Email : badminton@sport.com</p>
+        <p>Instagram : @badminton_indonesia</p>
+        <p>Telepon : 08xxxxxxxxxx</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Website Badminton</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

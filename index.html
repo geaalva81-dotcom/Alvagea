@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alva Christabel Gea</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Custom -->
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f0f6ff;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #5fa8d3;
+        }
+
+        .navbar-brand, .nav-link {
+            color: white !important;
+            font-weight: 500;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #74c0fc, #a5d8ff);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            animation: fadeIn 2s;
+        }
+
+        /* Animasi */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Foto */
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+            margin-bottom: 20px;
+            animation: zoomIn 2s;
+        }
+
+        @keyframes zoomIn {
+            from { transform: scale(0); }
+            to { transform: scale(1); }
+        }
+
+        /* Section */
+        section {
+            padding: 60px 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #5fa8d3;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Teks berjalan */
+        marquee {
+            background-color: #d0ebff;
+            padding: 10px;
+            color: #1c7ed6;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand" href="#">Alva Christabel Gea</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">about</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mobile.html">mobile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="badminton.html">badminton</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Teks Berjalan -->
+    <marquee>Selamat Datang di Website Pribadi Alva Christabel Gea ✨</marquee>
+
+    <!-- Header -->
+    <header id="home">
+        <img src="fotoalva1.jpg" alt="Foto Alva" class="profile-img">
+        <h1 class="display-5 fw-bold">Alva Christabel Gea</h1>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="container text-center">
+        <h2 class="mb-4 text-primary">About Me</h2>
+        <p>
+            Saya adalah Alva Christabel Gea, seorang pelajar yang tertarik pada dunia
+            teknologi, jaringan komputer, dan pengembangan web. Website ini dibuat
+            sebagai media pembelajaran dan portofolio sederhana.
+        </p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container text-center bg-white rounded shadow">
+        <h2 class="mb-4 text-primary">Contact</h2>
+        <p>Email : geaalva@gmail.com</p>
+        <p>WhatsApp : 082297244378</p>
+        <p>Instagram : @alva_gea</p>
+        <button class="btn btn-primary mt-3">Hubungi Saya</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 | Alva Christabel Gea</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
